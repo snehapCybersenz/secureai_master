@@ -1,0 +1,326 @@
+{
+  "agents": [
+    {
+      "agent_id": "unknown_shipit_22164",
+      "name": "Unknown AI: ShipIt",
+      "service_type": "Unknown",
+      "endpoint": "unknown",
+      "confidence": 0.3,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-17T12:34:21.231218Z",
+      "last_seen": "2025-06-18T14:44:21.231218Z",
+      "total_processes": 1,
+      "total_memory_usage": 2572288,
+      "process_names": [
+        "ShipIt"
+      ],
+      "executable_paths": [
+        "/Applications/Ollama.app/Contents/Frameworks/Squirrel.framework/Resources/ShipIt",
+        "/Applications/Claude.app/Contents/Frameworks/Squirrel.framework/Resources/ShipIt"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "local_service_11434",
+      "name": "Ollama",
+      "service_type": "LocalModel",
+      "endpoint": "127.0.0.1:11434",
+      "confidence": 0.9,
+      "detection_method": "PortScanning",
+      "first_detected": "2025-06-17T12:34:21.231507Z",
+      "last_seen": "2025-06-18T09:25:22.957633Z",
+      "total_processes": 0,
+      "total_memory_usage": 0,
+      "process_names": [],
+      "executable_paths": [],
+      "is_active": true
+    },
+    {
+      "agent_id": "local_service_5000",
+      "name": "Local AI Service",
+      "service_type": "LocalModel",
+      "endpoint": "127.0.0.1:5000",
+      "confidence": 0.7,
+      "detection_method": "PortScanning",
+      "first_detected": "2025-06-17T12:34:21.231508Z",
+      "last_seen": "2025-06-18T09:25:22.957628Z",
+      "total_processes": 0,
+      "total_memory_usage": 0,
+      "process_names": [],
+      "executable_paths": [],
+      "is_active": true
+    },
+    {
+      "agent_id": "cursor_ai_27427",
+      "name": "Cursor AI",
+      "service_type": "DesktopApp",
+      "endpoint": "api.cursor.sh",
+      "confidence": 0.9,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-17T12:34:21.231208Z",
+      "last_seen": "2025-06-17T12:34:21.231208Z",
+      "total_processes": 11,
+      "total_memory_usage": 873168896,
+      "process_names": [
+        "Cursor Helper",
+        "Cursor Helper (GPU)",
+        "Cursor Helper (Renderer)",
+        "Cursor",
+        "Cursor Helper (Plugin)",
+        "CursorUIViewService"
+      ],
+      "executable_paths": [
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Renderer).app/Contents/MacOS/Cursor Helper (Renderer)",
+        "/Applications/Cursor.app/Contents/MacOS/Cursor",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (GPU).app/Contents/MacOS/Cursor Helper (GPU)",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper.app/Contents/MacOS/Cursor Helper",
+        "/System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Plugin).app/Contents/MacOS/Cursor Helper (Plugin)"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "ollama_llm_14971",
+      "name": "Ollama",
+      "service_type": "LocalModel",
+      "endpoint": "localhost:11434",
+      "confidence": 0.95,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-17T12:34:21.231211Z",
+      "last_seen": "2025-06-17T12:34:21.231211Z",
+      "total_processes": 4,
+      "total_memory_usage": 38993920,
+      "process_names": [
+        "Ollama Helper",
+        "ollama",
+        "Ollama Helper (GPU)",
+        "Ollama"
+      ],
+      "executable_paths": [
+        "/Applications/Ollama.app/Contents/Resources/ollama",
+        "/Applications/Ollama.app/Contents/MacOS/Ollama",
+        "/Applications/Ollama.app/Contents/Frameworks/Ollama Helper (GPU).app/Contents/MacOS/Ollama Helper (GPU)",
+        "/Applications/Ollama.app/Contents/Frameworks/Ollama Helper.app/Contents/MacOS/Ollama Helper"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "unknown_node_65471",
+      "name": "Unknown AI: node",
+      "service_type": "Unknown",
+      "endpoint": "unknown",
+      "confidence": 0.3,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:24:09.346945Z",
+      "last_seen": "2025-06-18T09:24:09.346945Z",
+      "total_processes": 2,
+      "total_memory_usage": 36077568,
+      "process_names": [
+        "node"
+      ],
+      "executable_paths": [
+        "/opt/homebrew/bin/node"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "ollama_llm_65600",
+      "name": "Ollama",
+      "service_type": "LocalModel",
+      "endpoint": "localhost:11434",
+      "confidence": 0.95,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:24:09.346932Z",
+      "last_seen": "2025-06-18T09:24:09.346932Z",
+      "total_processes": 6,
+      "total_memory_usage": 279887872,
+      "process_names": [
+        "ollama",
+        "Ollama Helper (GPU)",
+        "Ollama Helper",
+        "Ollama"
+      ],
+      "executable_paths": [
+        "/Applications/Ollama.app/Contents/Frameworks/Ollama Helper.app/Contents/MacOS/Ollama Helper",
+        "/Applications/Ollama.app/Contents/Frameworks/Ollama Helper (GPU).app/Contents/MacOS/Ollama Helper (GPU)",
+        "/usr/local/bin/ollama",
+        "/Applications/Ollama.app/Contents/MacOS/Ollama",
+        "/Applications/Ollama.app/Contents/Resources/ollama"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "cursor_ai_64340",
+      "name": "Cursor AI",
+      "service_type": "DesktopApp",
+      "endpoint": "api.cursor.sh",
+      "confidence": 0.9,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:24:09.346940Z",
+      "last_seen": "2025-06-18T09:24:09.346940Z",
+      "total_processes": 10,
+      "total_memory_usage": 645005312,
+      "process_names": [
+        "Cursor Helper (GPU)",
+        "Cursor",
+        "Cursor Helper (Renderer)",
+        "CursorUIViewService",
+        "Cursor Helper",
+        "Cursor Helper (Plugin)"
+      ],
+      "executable_paths": [
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Plugin).app/Contents/MacOS/Cursor Helper (Plugin)",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (GPU).app/Contents/MacOS/Cursor Helper (GPU)",
+        "/Applications/Cursor.app/Contents/MacOS/Cursor",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Renderer).app/Contents/MacOS/Cursor Helper (Renderer)",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper.app/Contents/MacOS/Cursor Helper",
+        "/System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "claude_ai_65543",
+      "name": "Claude",
+      "service_type": "DesktopApp",
+      "endpoint": "api.anthropic.com",
+      "confidence": 0.9,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:24:09.346951Z",
+      "last_seen": "2025-06-18T09:24:09.346951Z",
+      "total_processes": 8,
+      "total_memory_usage": 543080448,
+      "process_names": [
+        "Claude Helper (GPU)",
+        "Claude",
+        "Claude Helper (Renderer)",
+        "Claude Helper"
+      ],
+      "executable_paths": [
+        "/Applications/Claude.app/Contents/Frameworks/Claude Helper (Renderer).app/Contents/MacOS/Claude Helper (Renderer)",
+        "/Applications/Claude.app/Contents/MacOS/Claude",
+        "/Applications/Claude.app/Contents/Frameworks/Claude Helper (GPU).app/Contents/MacOS/Claude Helper (GPU)",
+        "/Applications/Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+      ],
+      "is_active": false
+    },
+    {
+      "agent_id": "unknown_rust-analyzer_64382",
+      "name": "Unknown AI: rust-analyzer",
+      "service_type": "Unknown",
+      "endpoint": "unknown",
+      "confidence": 0.3,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:24:09.346921Z",
+      "last_seen": "2025-06-18T09:25:22.957633Z",
+      "total_processes": 1,
+      "total_memory_usage": 933888,
+      "process_names": [
+        "rust-analyzer"
+      ],
+      "executable_paths": [
+        "/Users/susmitkulkarni/.cursor/extensions/rust-lang.rust-analyzer-0.4.2501-darwin-arm64/server/rust-analyzer"
+      ],
+      "is_active": true
+    },
+    {
+      "agent_id": "claude_ai_65538",
+      "name": "Claude",
+      "service_type": "DesktopApp",
+      "endpoint": "api.anthropic.com",
+      "confidence": 0.9,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:25:22.956812Z",
+      "last_seen": "2025-06-18T09:25:22.956812Z",
+      "total_processes": 8,
+      "total_memory_usage": 519454720,
+      "process_names": [
+        "Claude",
+        "Claude Helper (Renderer)",
+        "Claude Helper",
+        "Claude Helper (GPU)"
+      ],
+      "executable_paths": [
+        "/Applications/Claude.app/Contents/Frameworks/Claude Helper (GPU).app/Contents/MacOS/Claude Helper (GPU)",
+        "/Applications/Claude.app/Contents/Frameworks/Claude Helper (Renderer).app/Contents/MacOS/Claude Helper (Renderer)",
+        "/Applications/Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper",
+        "/Applications/Claude.app/Contents/MacOS/Claude"
+      ],
+      "is_active": true
+    },
+    {
+      "agent_id": "unknown_node_65487",
+      "name": "Unknown AI: node",
+      "service_type": "Unknown",
+      "endpoint": "unknown",
+      "confidence": 0.3,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:25:22.956799Z",
+      "last_seen": "2025-06-18T09:25:22.956799Z",
+      "total_processes": 2,
+      "total_memory_usage": 197935104,
+      "process_names": [
+        "node"
+      ],
+      "executable_paths": [
+        "/opt/homebrew/bin/node"
+      ],
+      "is_active": true
+    },
+    {
+      "agent_id": "ollama_llm_65015",
+      "name": "Ollama",
+      "service_type": "LocalModel",
+      "endpoint": "localhost:11434",
+      "confidence": 0.95,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:25:22.956796Z",
+      "last_seen": "2025-06-18T09:25:22.956796Z",
+      "total_processes": 6,
+      "total_memory_usage": 47677440,
+      "process_names": [
+        "Ollama",
+        "Ollama Helper (GPU)",
+        "ollama",
+        "Ollama Helper"
+      ],
+      "executable_paths": [
+        "/Applications/Ollama.app/Contents/MacOS/Ollama",
+        "/usr/local/bin/ollama",
+        "/Applications/Ollama.app/Contents/Resources/ollama",
+        "/Applications/Ollama.app/Contents/Frameworks/Ollama Helper (GPU).app/Contents/MacOS/Ollama Helper (GPU)",
+        "/Applications/Ollama.app/Contents/Frameworks/Ollama Helper.app/Contents/MacOS/Ollama Helper"
+      ],
+      "is_active": true
+    },
+    {
+      "agent_id": "cursor_ai_64270",
+      "name": "Cursor AI",
+      "service_type": "DesktopApp",
+      "endpoint": "api.cursor.sh",
+      "confidence": 0.9,
+      "detection_method": "ProcessAnalysis",
+      "first_detected": "2025-06-18T09:25:22.956827Z",
+      "last_seen": "2025-06-18T09:25:22.956827Z",
+      "total_processes": 10,
+      "total_memory_usage": 567394304,
+      "process_names": [
+        "Cursor Helper",
+        "CursorUIViewService",
+        "Cursor Helper (Renderer)",
+        "Cursor Helper (GPU)",
+        "Cursor",
+        "Cursor Helper (Plugin)"
+      ],
+      "executable_paths": [
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (GPU).app/Contents/MacOS/Cursor Helper (GPU)",
+        "/Applications/Cursor.app/Contents/MacOS/Cursor",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Plugin).app/Contents/MacOS/Cursor Helper (Plugin)",
+        "/System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper.app/Contents/MacOS/Cursor Helper",
+        "/Applications/Cursor.app/Contents/Frameworks/Cursor Helper (Renderer).app/Contents/MacOS/Cursor Helper (Renderer)"
+      ],
+      "is_active": true
+    }
+  ],
+  "last_updated": "2025-06-18T09:25:22.957638Z"
+}

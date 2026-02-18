@@ -1,0 +1,9 @@
+{
+  "controller_url": "http://localhost:3001",
+  "application_key": "SECAI-MD1MIU8A-56309C89-567B1236-13DAB1C2",
+  "device_name": "LAPTOP-7P39M004",
+  "device_token": "773046076492c29432db8c090963a965ac8f26e2e2bb613d8df2c325160eb299",
+  "device_id": "5ab2587d-3427-4ca3-b3a0-a85a22807ffd",
+  "heartbeat_interval": 10,
+  "data_sync_interval": 10
+}
